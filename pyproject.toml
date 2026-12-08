@@ -1,0 +1,8 @@
+[project]
+name = "sec19-sketch-accuracy-space"
+version = "0.1.0"
+description = "Multi-objective task: sketch accuracy against serialized size"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
